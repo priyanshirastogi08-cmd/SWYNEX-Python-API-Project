@@ -23,3 +23,9 @@ SWYNEX-Python-API-Project/
 ├── exchange_client.py   # Public API client, JSON parsing, and error handling
 ├── logger_store.py      # CSV conversion history writer
 └── README.md            # Project documentation and usage guide
+```
+## Author
+
+**Priyanshi Rastogi**  
+B.Tech in Computer Science and Engineering, IIIT Pune  
+- GitHub: [@priyanshirastogi08-cmd](https://github.com/priyanshirastogi08-cmd)
